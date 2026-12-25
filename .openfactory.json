@@ -1,0 +1,12 @@
+{
+  "answers": {
+    "upkeep": {
+      "on": "2026-12-24",
+      "yes": "Weekly Development agent upkeep in the maintainer’s Codex workspace checks this local checkout for drift each Monday."
+    },
+    "tools": {
+      "on": "2026-12-24",
+      "yes": "The maintainer verified authenticated GitHub CLI access to thisisyoussef/instad and inspected repository metadata."
+    }
+  }
+}
